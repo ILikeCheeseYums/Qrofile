@@ -31,5 +31,13 @@
     <footer>
       <p>Site made by Alt</p>
     </footer>
+    <script>
+      let titleText = "Welcome to my site!  •  ";
+    
+      setInterval(() => {
+        titleText = titleText.slice(1) + titleText[0];
+        document.title = titleText;
+      }, 200);
+    </script>
   </body>
 </html>
