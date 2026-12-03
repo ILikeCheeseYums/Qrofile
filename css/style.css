@@ -15,11 +15,16 @@
 body {
   background: var(--primary);
   color: var(--text);
-  min-height: 100vh;
-  display: grid;
-  grid-template-rows: 1fr auto;
-  padding-top: 2rem;
-  cursor: url("assets/dogy.cur"), auto;
+  /* cursor: url("assets/dogy.cur"), auto; */
+}
+.bg-imgs{
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    padding-top: 2rem;
+    background: url(../assets/heart-svgrepo-com.svg);
+    background-size: 32px 32px;
+    background-repeat: space;
 }
 
 .content {
@@ -38,10 +43,11 @@ body {
   background: var(--primary);
   border-radius: var(--radius);
   border: 3px solid var(--border);
-  padding: 1.25rem;
+  padding: 1.25rem 0 1.25rem 0;
   display: grid;
   place-items: center;
 }
+
 
 footer {
   padding: 1.5rem 2rem;
