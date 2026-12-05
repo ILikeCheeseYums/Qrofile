@@ -23,7 +23,7 @@ body {
     grid-template-rows: 1fr auto;
     background: url(../assets/heart-svgrepo-com.svg);
     background-size: 32px 32px;
-    background-repeat: space;
+    background-repeat:space;
 }
 
 .content {
@@ -71,12 +71,28 @@ footer {
   min-height: 0;
 }
 
+@keyframes shake {
+  25%{transform: rotate(15deg);}
+  75%{transform: rotate(-15deg);}
+}
+
 .imgs-row img {
   height: 180px;
   width: 180px;
   object-fit: cover;
+  border-width: 1.5rem;
+  border-style: solid;
+  border-image: url("https://i.ibb.co/h1Q3bFn/83-B27704-CEA1-4-B8-F-BF79-90-D624-EDC6-F6.png") 8 fill round;
+  animation: shake 2s infinite ease-in-out;
+}
+.img-180{
+  width: 180px;
+  height: 180px;
 }
 
+.inactive{
+  display: none;
+}
 
 .sidebar,
 .mainbar {
